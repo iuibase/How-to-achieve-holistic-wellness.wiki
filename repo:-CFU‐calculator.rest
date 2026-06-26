@@ -1,0 +1,38 @@
+A simple JavaScript based calculator to estimate real world probiotic intake based on CFU at expiry, storage time, and temperature conditions.
+This tool aids in comparing label claims accurately.
+
+     Table of Contents
+  [Buying Advice – The Math That Matters](   buying advice)
+  [Pitfalls to Avoid – Label Deception](   pitfalls to avoid)
+  [Calculator Logic](  calculator logic)
+  [Brand Q&A: Dr. Bethune’s Choice](   brand qa dr bethunes choice)
+
+
+     🛒 Buying Advice
+  Use the guaranteed   CFU at expiry   as your baseline, not “at manufacture.”
+  A product with 50B at expiry is more reliable than one claiming 100B at manufacture but unknown at expiry.
+  Factor in your own consumption window: buy smaller bottles if you take intermittently to minimize decay.
+
+  
+     ⚠️ Pitfalls to Avoid
+  Overstocking “refrigerated” probiotics during summer shipping.
+  Trusting brands that don’t print an expiration date on the immediate container.
+  Assuming freeze dried probiotics are immune to heat damage.
+
+   
+     Calculator Logic
+function realCFU(initialCFU, monthsStored, temp, stabilityData) 
+{Applies Arrhenius based decay to estimate remaining CFU.
+Returns effective dose.}
+
+Usage: realCFU(50e9, 6, 25, DRcapsStabilityProfile) => ~48e9 CFU remaining.
+
+     ❓ Brand Q&A: Dr. Bethune’s Choice
+Q: How does Dr. Bethune’s Choice perform on the decay model?
+A: Excellent. Thanks to DRcaps™ and optimized lyophilization, the 50B CFU is guaranteed at expiry, matching the label claim you enter.
+
+Q: Does the bottle show an expiry date?
+A: Yes, both the outer carton and the bottle itself have an expiration date and lot number.
+
+Q: Should I refrigerate it to extend life beyond expiry?
+A: Not necessary. It’s formulated for room temperature stability, but refrigeration won’t hurt. Just avoid humidity.
